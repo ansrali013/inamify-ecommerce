@@ -1,0 +1,109 @@
+name,category,price,stock,emoji,description,image_url
+Basmati rice 5kg,Groceries & Pets,14,25,🍚,Basmati rice 5kg from our Groceries & Pets range.,/static/products/basmati-rice-5kg.svg
+Cooking oil 3L,Groceries & Pets,12,25,🛢️,Cooking oil 3L from our Groceries & Pets range.,/static/products/cooking-oil-3l.svg
+Black tea loose leaf 450g,Groceries & Pets,9,25,🍵,Black tea loose leaf 450g from our Groceries & Pets range.,/static/products/black-tea-loose-leaf-450g.svg
+Whole wheat flour 10kg,Groceries & Pets,11,25,🌾,Whole wheat flour 10kg from our Groceries & Pets range.,/static/products/whole-wheat-flour-10kg.svg
+Mixed lentils pack 2kg,Groceries & Pets,8,25,🫘,Mixed lentils pack 2kg from our Groceries & Pets range.,/static/products/mixed-lentils-pack-2kg.svg
+Eggs tray of 30,Groceries & Pets,7,25,🥚,Eggs tray of 30 from our Groceries & Pets range.,/static/products/eggs-tray-of-30.svg
+Dry dog food 3kg,Groceries & Pets,22,25,🐶,Dry dog food 3kg from our Groceries & Pets range.,/static/products/dry-dog-food-3kg.svg
+Cat litter 5kg,Groceries & Pets,10,25,🐱,Cat litter 5kg from our Groceries & Pets range.,/static/products/cat-litter-5kg.svg
+Vitamin C serum 30ml,Health & Beauty,22,25,🧴,Vitamin C serum 30ml from our Health & Beauty range.,/static/products/vitamin-c-serum-30ml.svg
+Sunscreen SPF 50 60ml,Health & Beauty,15,25,☀️,Sunscreen SPF 50 60ml from our Health & Beauty range.,/static/products/sunscreen-spf-50-60ml.svg
+Gentle face wash 150ml,Health & Beauty,8,25,🧼,Gentle face wash 150ml from our Health & Beauty range.,/static/products/gentle-face-wash-150ml.svg
+Moisturising cream 100ml,Health & Beauty,11,25,🧴,Moisturising cream 100ml from our Health & Beauty range.,/static/products/moisturising-cream-100ml.svg
+Aloe vera gel 200ml,Health & Beauty,7,25,🌿,Aloe vera gel 200ml from our Health & Beauty range.,/static/products/aloe-vera-gel-200ml.svg
+Herbal shampoo 400ml,Health & Beauty,10,25,🚿,Herbal shampoo 400ml from our Health & Beauty range.,/static/products/herbal-shampoo-400ml.svg
+Electric toothbrush,Health & Beauty,29,25,🪥,Electric toothbrush from our Health & Beauty range.,/static/products/electric-toothbrush.svg
+Hair oil 200ml,Health & Beauty,6,25,💧,Hair oil 200ml from our Health & Beauty range.,/static/products/hair-oil-200ml.svg
+Air fryer 4L,Kitchen Appliances,79,25,🍳,Air fryer 4L from our Kitchen Appliances range.,/static/products/air-fryer-4l.svg
+Electric kettle 1.7L,Kitchen Appliances,34,25,☕,Electric kettle 1.7L from our Kitchen Appliances range.,/static/products/electric-kettle-1-7l.svg
+Blender 600W,Kitchen Appliances,45,25,🥤,Blender 600W from our Kitchen Appliances range.,/static/products/blender-600w.svg
+Toaster 2-slice,Kitchen Appliances,29,25,🍞,Toaster 2-slice from our Kitchen Appliances range.,/static/products/toaster-2-slice.svg
+Rice cooker 1.8L,Kitchen Appliances,39,25,🍚,Rice cooker 1.8L from our Kitchen Appliances range.,/static/products/rice-cooker-1-8l.svg
+Hand mixer,Kitchen Appliances,24,25,🍰,Hand mixer from our Kitchen Appliances range.,/static/products/hand-mixer.svg
+Microwave oven 20L,Kitchen Appliances,110,25,♨️,Microwave oven 20L from our Kitchen Appliances range.,/static/products/microwave-oven-20l.svg
+Induction cooker,Kitchen Appliances,55,25,🔥,Induction cooker from our Kitchen Appliances range.,/static/products/induction-cooker.svg
+Cotton kurta,Fashion,28,25,👕,Cotton kurta from our Fashion range.,/static/products/cotton-kurta.svg
+Denim jacket,Fashion,52,25,🧥,Denim jacket from our Fashion range.,/static/products/denim-jacket.svg
+Sports sneakers,Fashion,60,25,👟,Sports sneakers from our Fashion range.,/static/products/sports-sneakers.svg
+Leather wallet,Fashion,25,25,👛,Leather wallet from our Fashion range.,/static/products/leather-wallet.svg
+Sunglasses UV400,Fashion,18,25,🕶️,Sunglasses UV400 from our Fashion range.,/static/products/sunglasses-uv400.svg
+Cotton socks 5-pack,Fashion,9,25,🧦,Cotton socks 5-pack from our Fashion range.,/static/products/cotton-socks-5-pack.svg
+Lawn dupatta,Fashion,20,25,🧣,Lawn dupatta from our Fashion range.,/static/products/lawn-dupatta.svg
+Travel duffel bag,Fashion,35,25,🧳,Travel duffel bag from our Fashion range.,/static/products/travel-duffel-bag.svg
+Cotton bedsheet set,Home,38,25,🛏️,Cotton bedsheet set from our Home range.,/static/products/cotton-bedsheet-set.svg
+Bath towel set,Home,26,25,🛁,Bath towel set from our Home range.,/static/products/bath-towel-set.svg
+Wall clock,Home,21,25,🕰️,Wall clock from our Home range.,/static/products/wall-clock.svg
+Storage baskets set,Home,19,25,🧺,Storage baskets set from our Home range.,/static/products/storage-baskets-set.svg
+Table lamp,Home,27,25,💡,Table lamp from our Home range.,/static/products/table-lamp.svg
+Cushion covers 4-pack,Home,17,25,🛋️,Cushion covers 4-pack from our Home range.,/static/products/cushion-covers-4-pack.svg
+Non-stick cookware set,Home,64,25,🍲,Non-stick cookware set from our Home range.,/static/products/non-stick-cookware-set.svg
+Scented candle set,Home,18,25,🕯️,Scented candle set from our Home range.,/static/products/scented-candle-set.svg
+Wireless earbuds,Electronics,39,25,🎧,Wireless earbuds from our Electronics range.,/static/products/wireless-earbuds.svg
+Power bank 10000mAh,Electronics,22,25,🔋,Power bank 10000mAh from our Electronics range.,/static/products/power-bank-10000mah.svg
+Smart watch,Electronics,49,25,⌚,Smart watch from our Electronics range.,/static/products/smart-watch.svg
+Bluetooth speaker,Electronics,33,25,🔊,Bluetooth speaker from our Electronics range.,/static/products/bluetooth-speaker.svg
+USB-C fast charger,Electronics,16,25,🔌,USB-C fast charger from our Electronics range.,/static/products/usb-c-fast-charger.svg
+Phone stand,Electronics,9,25,📱,Phone stand from our Electronics range.,/static/products/phone-stand.svg
+Webcam 1080p,Electronics,31,25,📷,Webcam 1080p from our Electronics range.,/static/products/webcam-1080p.svg
+Mechanical keyboard,Electronics,89,25,⌨️,Mechanical keyboard from our Electronics range.,/static/products/mechanical-keyboard.svg
+Smartphone 6.5 inch 128GB,Mobiles & Accessories,179,25,📱,Smartphone 6.5 inch 128GB from our Mobiles & Accessories range.,/static/products/smartphone-6-5-inch-128gb.svg
+Phone case shockproof,Mobiles & Accessories,8,25,📲,Phone case shockproof from our Mobiles & Accessories range.,/static/products/phone-case-shockproof.svg
+Tempered glass protector,Mobiles & Accessories,5,25,🛡️,Tempered glass protector from our Mobiles & Accessories range.,/static/products/tempered-glass-protector.svg
+Wireless charger pad,Mobiles & Accessories,19,25,🔋,Wireless charger pad from our Mobiles & Accessories range.,/static/products/wireless-charger-pad.svg
+Braided charging cable 1m,Mobiles & Accessories,6,25,🔌,Braided charging cable 1m from our Mobiles & Accessories range.,/static/products/braided-charging-cable-1m.svg
+Bluetooth headset,Mobiles & Accessories,17,25,🎧,Bluetooth headset from our Mobiles & Accessories range.,/static/products/bluetooth-headset.svg
+Selfie stick tripod,Mobiles & Accessories,14,25,🤳,Selfie stick tripod from our Mobiles & Accessories range.,/static/products/selfie-stick-tripod.svg
+Car phone holder,Mobiles & Accessories,11,25,🚗,Car phone holder from our Mobiles & Accessories range.,/static/products/car-phone-holder.svg
+Memory card 64GB,Mobiles & Accessories,12,25,💾,Memory card 64GB from our Mobiles & Accessories range.,/static/products/memory-card-64gb.svg
+Ring light 10 inch,Mobiles & Accessories,21,25,💡,Ring light 10 inch from our Mobiles & Accessories range.,/static/products/ring-light-10-inch.svg
+Yoga mat 6mm,Sports & Fitness,17,25,🧘,Yoga mat 6mm from our Sports & Fitness range.,/static/products/yoga-mat-6mm.svg
+Dumbbell set 10kg,Sports & Fitness,32,25,🏋️,Dumbbell set 10kg from our Sports & Fitness range.,/static/products/dumbbell-set-10kg.svg
+Skipping rope,Sports & Fitness,6,25,🪢,Skipping rope from our Sports & Fitness range.,/static/products/skipping-rope.svg
+Football size 5,Sports & Fitness,18,25,⚽,Football size 5 from our Sports & Fitness range.,/static/products/football-size-5.svg
+Badminton racket pair,Sports & Fitness,24,25,🏸,Badminton racket pair from our Sports & Fitness range.,/static/products/badminton-racket-pair.svg
+Cricket bat,Sports & Fitness,39,25,🏏,Cricket bat from our Sports & Fitness range.,/static/products/cricket-bat.svg
+Resistance bands set,Sports & Fitness,13,25,💪,Resistance bands set from our Sports & Fitness range.,/static/products/resistance-bands-set.svg
+Steel water bottle 1L,Sports & Fitness,15,25,🥤,Steel water bottle 1L from our Sports & Fitness range.,/static/products/steel-water-bottle-1l.svg
+Gym gloves,Sports & Fitness,11,25,🧤,Gym gloves from our Sports & Fitness range.,/static/products/gym-gloves.svg
+Running armband,Sports & Fitness,8,25,🏃,Running armband from our Sports & Fitness range.,/static/products/running-armband.svg
+Building blocks 200 pcs,Toys & Baby,19,25,🧱,Building blocks 200 pcs from our Toys & Baby range.,/static/products/building-blocks-200-pcs.svg
+Remote control car,Toys & Baby,27,25,🚙,Remote control car from our Toys & Baby range.,/static/products/remote-control-car.svg
+Soft teddy bear,Toys & Baby,14,25,🧸,Soft teddy bear from our Toys & Baby range.,/static/products/soft-teddy-bear.svg
+Jigsaw puzzle 500 pcs,Toys & Baby,12,25,🧩,Jigsaw puzzle 500 pcs from our Toys & Baby range.,/static/products/jigsaw-puzzle-500-pcs.svg
+Baby feeding bottle,Toys & Baby,9,25,🍼,Baby feeding bottle from our Toys & Baby range.,/static/products/baby-feeding-bottle.svg
+Diaper pack of 40,Toys & Baby,16,25,👶,Diaper pack of 40 from our Toys & Baby range.,/static/products/diaper-pack-of-40.svg
+Baby blanket,Toys & Baby,18,25,🛌,Baby blanket from our Toys & Baby range.,/static/products/baby-blanket.svg
+Kids art set,Toys & Baby,13,25,🎨,Kids art set from our Toys & Baby range.,/static/products/kids-art-set.svg
+Family board game,Toys & Baby,22,25,🎲,Family board game from our Toys & Baby range.,/static/products/family-board-game.svg
+Stacking rings,Toys & Baby,8,25,🪀,Stacking rings from our Toys & Baby range.,/static/products/stacking-rings.svg
+Notebook A5 pack of 3,Books & Stationery,7,25,📓,Notebook A5 pack of 3 from our Books & Stationery range.,/static/products/notebook-a5-pack-of-3.svg
+Gel pens 10 pack,Books & Stationery,5,25,🖊️,Gel pens 10 pack from our Books & Stationery range.,/static/products/gel-pens-10-pack.svg
+Desk planner,Books & Stationery,9,25,🗓️,Desk planner from our Books & Stationery range.,/static/products/desk-planner.svg
+Highlighters 6 pack,Books & Stationery,4,25,🖍️,Highlighters 6 pack from our Books & Stationery range.,/static/products/highlighters-6-pack.svg
+Sticky notes set,Books & Stationery,4,25,🗒️,Sticky notes set from our Books & Stationery range.,/static/products/sticky-notes-set.svg
+Scientific calculator,Books & Stationery,14,25,🧮,Scientific calculator from our Books & Stationery range.,/static/products/scientific-calculator.svg
+Geometry box,Books & Stationery,5,25,📐,Geometry box from our Books & Stationery range.,/static/products/geometry-box.svg
+Colour pencils 24,Books & Stationery,8,25,✏️,Colour pencils 24 from our Books & Stationery range.,/static/products/colour-pencils-24.svg
+Stapler with pins,Books & Stationery,6,25,📎,Stapler with pins from our Books & Stationery range.,/static/products/stapler-with-pins.svg
+School backpack,Books & Stationery,29,25,🎒,School backpack from our Books & Stationery range.,/static/products/school-backpack.svg
+Car vacuum cleaner,Automotive & Tools,25,25,🧹,Car vacuum cleaner from our Automotive & Tools range.,/static/products/car-vacuum-cleaner.svg
+Portable tyre inflator,Automotive & Tools,32,25,🛞,Portable tyre inflator from our Automotive & Tools range.,/static/products/portable-tyre-inflator.svg
+Jump start cables,Automotive & Tools,14,25,🔌,Jump start cables from our Automotive & Tools range.,/static/products/jump-start-cables.svg
+Microfiber cloths 6 pack,Automotive & Tools,7,25,🧽,Microfiber cloths 6 pack from our Automotive & Tools range.,/static/products/microfiber-cloths-6-pack.svg
+Car air freshener,Automotive & Tools,4,25,🌸,Car air freshener from our Automotive & Tools range.,/static/products/car-air-freshener.svg
+Screwdriver set 32 pcs,Automotive & Tools,17,25,🪛,Screwdriver set 32 pcs from our Automotive & Tools range.,/static/products/screwdriver-set-32-pcs.svg
+Cordless drill,Automotive & Tools,59,25,🔧,Cordless drill from our Automotive & Tools range.,/static/products/cordless-drill.svg
+Tape measure 5m,Automotive & Tools,6,25,📏,Tape measure 5m from our Automotive & Tools range.,/static/products/tape-measure-5m.svg
+LED torch,Automotive & Tools,9,25,🔦,LED torch from our Automotive & Tools range.,/static/products/led-torch.svg
+Toolbox 17 inch,Automotive & Tools,22,25,🧰,Toolbox 17 inch from our Automotive & Tools range.,/static/products/toolbox-17-inch.svg
+Garden hose 15m,Garden & Outdoors,23,25,🚿,Garden hose 15m from our Garden & Outdoors range.,/static/products/garden-hose-15m.svg
+Flower pots set of 3,Garden & Outdoors,15,25,🪴,Flower pots set of 3 from our Garden & Outdoors range.,/static/products/flower-pots-set-of-3.svg
+Watering can 5L,Garden & Outdoors,10,25,💧,Watering can 5L from our Garden & Outdoors range.,/static/products/watering-can-5l.svg
+Pruning shears,Garden & Outdoors,12,25,✂️,Pruning shears from our Garden & Outdoors range.,/static/products/pruning-shears.svg
+Camping tent 2 person,Garden & Outdoors,54,25,⛺,Camping tent 2 person from our Garden & Outdoors range.,/static/products/camping-tent-2-person.svg
+Sleeping bag,Garden & Outdoors,38,25,🛌,Sleeping bag from our Garden & Outdoors range.,/static/products/sleeping-bag.svg
+Solar garden lights 4 pack,Garden & Outdoors,21,25,🌞,Solar garden lights 4 pack from our Garden & Outdoors range.,/static/products/solar-garden-lights-4-pack.svg
+Picnic mat waterproof,Garden & Outdoors,13,25,🧺,Picnic mat waterproof from our Garden & Outdoors range.,/static/products/picnic-mat-waterproof.svg
+Folding camping chair,Garden & Outdoors,19,25,🪑,Folding camping chair from our Garden & Outdoors range.,/static/products/folding-camping-chair.svg
+Insect repellent spray,Garden & Outdoors,6,25,🦟,Insect repellent spray from our Garden & Outdoors range.,/static/products/insect-repellent-spray.svg
